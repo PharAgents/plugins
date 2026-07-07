@@ -1,0 +1,26 @@
+{
+  "name": "pharm-cu",
+  "owner": {
+    "name": "Natapol Pornputtapong",
+    "email": "natapol.p@pharm.chula.ac.th"
+  },
+  "version": 1.0,
+  "plugins": [
+    {
+      "name": "pharskills",
+      "source": {
+        "source": "github",
+        "repo": "PharAgents/pharskills"
+      },
+      "description": "Skills for pharmacist"
+    },
+    {
+      "name": "academics",
+      "source": {
+        "source": "github",
+        "repo": "PharAgents/academics"
+      },
+      "description": "Skills for pharmacist"
+    }
+  ]
+}
